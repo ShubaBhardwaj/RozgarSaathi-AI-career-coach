@@ -1,0 +1,11 @@
+career:
+  - matchResume:
+  - interviewQuestions:
+  - evaluateAnswer:
+  - listAnalyses:
+tracker:
+  - listApplications:
+  - addApplication:
+  - updateStatus:
+  - deleteApplication:
+  - stats:

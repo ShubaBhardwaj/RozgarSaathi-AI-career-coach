@@ -1,0 +1,11 @@
+name: _
+publish_to: none
+
+environment:
+  sdk: '^3.12.2'
+
+workspace:
+  - rozgar_saathi_client
+  - rozgar_saathi_server
+  - rozgar_saathi_flutter
+

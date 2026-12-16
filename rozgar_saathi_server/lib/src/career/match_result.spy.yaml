@@ -1,0 +1,17 @@
+### Result of matching a resume against a job description.
+class: MatchResult
+fields:
+  ### Overall match score from 0 to 100.
+  score: int
+  ### Skills found in both the resume and the job description.
+  matchedSkills: List<String>
+  ### Skills the job asks for that are missing from the resume.
+  missingSkills: List<String>
+  ### What already looks strong in the resume for this role.
+  strengths: List<String>
+  ### Concrete fixes to make the resume stronger for this job.
+  improvements: List<String>
+  ### A rewritten professional summary tailored to this job.
+  improvedSummary: String
+  ### Which engine produced it: "gemini" or "offline".
+  engine: String

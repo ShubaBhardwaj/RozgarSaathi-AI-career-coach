@@ -1,0 +1,13 @@
+### Feedback on a student's practice interview answer.
+class: AnswerFeedback
+fields:
+  ### Score from 0 to 100.
+  score: int
+  ### What the answer did well.
+  strengths: List<String>
+  ### What was missing or weak.
+  gaps: List<String>
+  ### A stronger version of the answer to learn from.
+  improvedAnswer: String
+  ### Which engine produced it: "gemini" or "offline".
+  engine: String

@@ -1,0 +1,11 @@
+### One interview practice question.
+class: InterviewQuestion
+fields:
+  ### The question text.
+  question: String
+  ### Category such as Technical, Project or HR.
+  category: String
+  ### A small hint on how to approach the answer.
+  hint: String
+  ### Points a strong answer should cover.
+  idealPoints: List<String>

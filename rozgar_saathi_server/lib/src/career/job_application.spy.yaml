@@ -1,0 +1,16 @@
+### A job application the student is tracking, stored in PostgreSQL.
+class: JobApplication
+table: job_application
+fields:
+  ### Company name.
+  company: String
+  ### Role applied for.
+  role: String
+  ### Status: Applied, Interview, Offer, Rejected or Saved.
+  status: String
+  ### Optional link to the job posting.
+  link: String?
+  ### Optional personal notes.
+  notes: String?
+  ### When the application was added.
+  createdAt: DateTime

@@ -1,0 +1,8 @@
+### Application counts by status for the tracker header.
+class: TrackerStats
+fields:
+  total: int
+  applied: int
+  interview: int
+  offer: int
+  rejected: int
