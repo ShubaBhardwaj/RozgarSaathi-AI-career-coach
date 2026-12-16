@@ -1,0 +1,7 @@
+project:
+  projectId: rozgar-saathi
+  scripts:
+    pre_deploy:
+      - serverpod generate
+      - serverpod run flutter_build
+    post_deploy: []
